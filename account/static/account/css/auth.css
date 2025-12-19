@@ -1,0 +1,87 @@
+/* ---------- General Layout ---------- */
+.auth-body {
+  background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+/* ---------- Container ---------- */
+.auth-container {
+    /* display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center; */
+  background: #121212;
+  padding: 2.5rem 3rem;
+  border-radius: 16px;
+  box-shadow: 0 0 25px rgba(255, 140, 0, 0.15);
+  width: 100%;
+  max-width: 400px;
+}
+.centerdiv{
+      display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    /* text-align: center; */
+}
+
+/* ---------- Titles ---------- */
+.auth-title {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(90deg, #ff8000, #ffb347);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ---------- Form Styles ---------- */
+.auth-form .form-group {
+  margin-bottom: 1.2rem;
+}
+
+.auth-form label {
+  display: block;
+  font-size: 0.95rem;
+  color: #f0f0f0;
+  margin-bottom: 0.5rem;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 10px 12px;
+  background: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.auth-form input:focus {
+  outline: none;
+  border-color: #ff8000;
+  box-shadow: 0 0 8px rgba(255, 128, 0, 0.4);
+}
+
+/* ---------- Button ---------- */
+.auth-btn {
+  width: 100%;
+  background: linear-gradient(90deg, #ff8000, #ffb347);
+  border: none;
+  color: #121212;
+  font-weight: 600;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.auth-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 10px rgba(255, 140, 0, 0.3);
+}
